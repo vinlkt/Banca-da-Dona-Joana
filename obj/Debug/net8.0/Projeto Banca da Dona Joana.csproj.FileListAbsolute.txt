@@ -1,0 +1,14 @@
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\bin\Debug\net8.0\Projeto Banca da Dona Joana.exe
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\bin\Debug\net8.0\Projeto Banca da Dona Joana.deps.json
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\bin\Debug\net8.0\Projeto Banca da Dona Joana.runtimeconfig.json
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\bin\Debug\net8.0\Projeto Banca da Dona Joana.dll
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\bin\Debug\net8.0\Projeto Banca da Dona Joana.pdb
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\Projeto Banca da Dona Joana.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\Projeto Banca da Dona Joana.AssemblyInfoInputs.cache
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\Projeto Banca da Dona Joana.AssemblyInfo.cs
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\Projeto Banca da Dona Joana.csproj.CoreCompileInputs.cache
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\Projeto Banca da Dona Joana.dll
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\refint\Projeto Banca da Dona Joana.dll
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\Projeto Banca da Dona Joana.pdb
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\Projeto Banca da Dona Joana.genruntimeconfig.cache
+C:\Users\432291624\Documents\Projetos\Projeto Banca da Dona Joana\obj\Debug\net8.0\ref\Projeto Banca da Dona Joana.dll
